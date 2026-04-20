@@ -63,7 +63,7 @@ github-activity kamranahmedse
 - Closed a pull request kamranahmedse/project-x
 ```
 
-##
+## 🏗️ Project Structure
 
 ```text
 github-activity-cli/
